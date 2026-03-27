@@ -1,0 +1,10 @@
+venv/
+.env
+logs/
+output/
+linkedin_profile/
+last_run_hh.json
+__pycache__/
+*.pyc
+*.pyo
+last_run.json

@@ -1,0 +1,1 @@
+0 10 * * * cd /home/ubuntu/hh_ln_parser && docker compose run --rm parser >> /home/ubuntu/hh_ln_parser/logs/cron.log 2>&1

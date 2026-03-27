@@ -1,0 +1,12 @@
+version: "3.8"
+
+services:
+  parser:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      - ./linkedin_profile:/app/linkedin_profile
+      - ./logs:/app/logs
+      - ./last_run.json:/app/last_run.json
+    restart: "no"
